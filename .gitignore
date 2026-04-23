@@ -1,0 +1,30 @@
+[core]
+	autocrlf = true
+[user]
+	name = Pragati
+	email = pragati@example.com
+
+# Build artifacts
+[Bb]in/
+[Oo]bj/
+
+# IDE files
+.vs/
+.idea/
+*.user
+*.userosscache
+*.sln.docstate
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstate
+
+# Log files
+logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+bin/
+obj/
+*.user
+*.suo
+*.sln.dotSettings.user
+.vs/
+.idea/
+.vscode/
+logs/
+out/
+appsettings.Local.json
+*.db
+*.db-journal
